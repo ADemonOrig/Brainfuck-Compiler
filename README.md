@@ -1,1 +1,1 @@
-# brainfuck-compiler
+# Brainfuck Compiler
